@@ -9,9 +9,9 @@ Run CMake to configure build:
 
     cmake -B build -DWITH_TESTS=ON -DPEDANTIC=ON .
 
-Build: `cmake -B build --build`
+Build: `cmake --build build`
 
-Install: `cmake -B build --target install`
+Install: `cmake --build build --target install`
 
 **Start Xvfb and openbox (or a Wayland compositor) before running any
 `build/copyq` or `build/copyq-tests` command**, otherwise the process will
